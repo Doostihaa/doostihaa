@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Doostihaa.com - GitHub Pages Hub</title>
-<meta name="description" content="Official archive and SEO hub for Doostihaa.com with direct links and Tier 1/Tier 2 hubs." />
-<link rel="canonical" href="https://site.doostihaa.workers.dev/" />
+<meta name="description" content="Official archive and SEO hub for Doostihaa.com with direct links, latest indexed pages, and official hubs." />
+<link rel="canonical" href="https://doostihaa.github.io/doostihaa/" />
 <style>
 :root{--bg:#0b1020;--panel:#121a33;--card:#182342;--border:rgba(255,255,255,0.09);--text:#eef2ff;--muted:#9fb0d9;--accent:#38bdf8;--accent2:#818cf8;}
 *{box-sizing:border-box;}
@@ -15,19 +15,25 @@ body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(cir
 .hero h1{margin:0 0 8px 0;font-size:26px;font-weight:700;}
 .hero p{margin:0 0 16px 0;color:var(--muted);font-size:14px;}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;}
-.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:13px;}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:13px;transition:opacity .15s ease,transform .15s ease;}
+.btn:hover{opacity:.92;transform:translateY(-1px);}
 .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#061024;}
 .btn-ghost{background:rgba(255,255,255,0.07);color:var(--text);border:1px solid var(--border);}
 .section{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px;}
-.section h2{margin:0 0 14px 0;font-size:18px;color:#fff;border-bottom:1px solid var(--border);padding-bottom:10px;}
+.sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--border);padding-bottom:10px;margin-bottom:14px;}
+.sec-head h2{margin:0;font-size:18px;color:#fff;}
+.sec-meta{font-size:12px;color:var(--muted);background:rgba(255,255,255,0.05);padding:3px 10px;border-radius:999px;border:1px solid var(--border);}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;}
 .hub-card{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--border);color:var(--text);text-decoration:none;transition:transform .15s ease,border-color .15s ease;}
 .hub-card:hover{transform:translateY(-2px);border-color:var(--accent);}
 .hub-title{font-size:13px;font-weight:700;}
 .hub-badge{font-size:10px;padding:2px 7px;border-radius:999px;background:rgba(56,189,248,0.16);color:var(--accent);white-space:nowrap;}
-.posts-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;}
-.posts-list li a{display:block;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.05);color:var(--muted);text-decoration:none;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.posts-list li a:hover{color:#fff;border-color:var(--accent2);}
+.posts-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
+.posts-list li a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 16px;border-radius:11px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.07);color:var(--text);text-decoration:none;font-size:14px;text-align:right;transition:border-color .15s ease,background .15s ease,transform .15s ease;}
+.posts-list li a:hover{color:#fff;background:rgba(56,189,248,0.08);border-color:var(--accent);transform:translateX(-2px);}
+.post-title{flex:1;line-height:1.7;word-break:break-word;}
+.post-id{font-size:11px;font-family:Consolas,monospace;color:var(--accent);background:rgba(56,189,248,0.12);padding:2px 9px;border-radius:999px;white-space:nowrap;direction:ltr;}
+.archive-bar{margin-top:18px;text-align:center;}
 .footer{text-align:center;color:var(--muted);font-size:12px;margin-top:16px;}
 .footer a{color:var(--accent);text-decoration:none;}
 </style>
@@ -36,15 +42,19 @@ body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(cir
 <div class="wrap">
   <section class="hero">
     <h1>Doostihaa.com Archive &amp; Link Hub</h1>
-    <p>Direct access to main categories, indexed pages in this repository, and official hubs.</p>
+    <p>Direct access to main categories, latest indexed pages, full searchable archive, and official hubs.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://site.doostihaa.workers.dev/" target="_blank" rel="noopener">Main Website</a>
+      <a class="btn btn-ghost" href="./archive.html">Full Archive (16)</a>
       <a class="btn btn-ghost" href="https://doostihaa.github.io/doostihaa/sitemap.xml">Sitemap.xml</a>
       <a class="btn btn-ghost" href="https://doostihaa.github.io/doostihaa/robots.txt">Robots.txt</a>
     </div>
   </section>
   <section class="section">
-    <h2>Main Categories &amp; Official Hubs</h2>
+    <div class="sec-head">
+      <h2>Main Categories &amp; Official Hubs</h2>
+      <span class="sec-meta">Verified Network</span>
+    </div>
     <div class="grid">
 <a class="hub-card" href="https://www.doostihaa.com" target="_blank" rel="noopener"><span class="hub-title">Main Site</span><span class="hub-badge">Main</span></a>
 <a class="hub-card" href="https://www.doostihaa.com/topics/dl-film/dubing-movies" target="_blank" rel="noopener"><span class="hub-title">Foreign Dubbed Movies</span><span class="hub-badge">Movies</span></a>
@@ -74,26 +84,34 @@ body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(cir
     </div>
   </section>
   <section class="section">
-    <h2>Latest Indexed Pages</h2>
+    <div class="sec-head">
+      <h2>Latest Indexed Pages</h2>
+      <span class="sec-meta">Showing 16 of 16</span>
+    </div>
     <ul class="posts-list">
-<li><a href="./posts/post-258002.html">دانلود سریال هری پاتر Harry Potter 2026</a></li>
-<li><a href="./posts/post-244528.html">Post #244528</a></li>
-<li><a href="./posts/post-227933.html">Post #227933</a></li>
-<li><a href="./posts/post-225968.html">Post #225968</a></li>
-<li><a href="./posts/post-220632.html">Post #220632</a></li>
-<li><a href="./posts/post-219424.html">Post #219424</a></li>
-<li><a href="./posts/post-181144.html">Post #181144</a></li>
-<li><a href="./posts/post-175314.html">Post #175314</a></li>
-<li><a href="./posts/post-170079.html">Post #170079</a></li>
-<li><a href="./posts/post-157881.html">Post #157881</a></li>
-<li><a href="./posts/post-136406.html">Post #136406</a></li>
-<li><a href="./posts/post-93227.html">Post #93227</a></li>
-<li><a href="./posts/post-66269.html">Post #66269</a></li>
-<li><a href="./posts/post-52867.html">Post #52867</a></li>
+<li><a href="./posts/post-258002.html"><span class="post-title">دانلود سریال هری پاتر Harry Potter 2026</span><span class="post-id">#258002</span></a></li>
+<li><a href="./posts/post-244528.html"><span class="post-title">دانلود سریال شرکت صندلی‌سازی The Chair Company 2025</span><span class="post-id">#244528</span></a></li>
+<li><a href="./posts/post-227933.html"><span class="post-title">دانلود مستند کانک و مسائل زندگی Cunk on Life 2024</span><span class="post-id">#227933</span></a></li>
+<li><a href="./posts/post-225968.html"><span class="post-title">دانلود سریال رقبا Rivals 2024</span><span class="post-id">#225968</span></a></li>
+<li><a href="./posts/post-220632.html"><span class="post-title">دانلود فیلم یک حرکت سریع One Fast Move 2024</span><span class="post-id">#220632</span></a></li>
+<li><a href="./posts/post-219424.html"><span class="post-title">دانلود انیمیشن یک قدم کوچک One Small Step 2018</span><span class="post-id">#219424</span></a></li>
+<li><a href="./posts/post-181144.html"><span class="post-title">دانلود فیلم اوپنهایمر Oppenheimer 2023</span><span class="post-id">#181144</span></a></li>
+<li><a href="./posts/post-175314.html"><span class="post-title">دانلود فیلم مردن برای یک دلار Dead for a Dollar 2022</span><span class="post-id">#175314</span></a></li>
+<li><a href="./posts/post-170079.html"><span class="post-title">دانلود فیلم جاده ای به گالنا The Road to Galena 2022</span><span class="post-id">#170079</span></a></li>
+<li><a href="./posts/post-157881.html"><span class="post-title">دانلود سریال فریا: تاریک ترین نور Feria: The Darkest Light 2022</span><span class="post-id">#157881</span></a></li>
+<li><a href="./posts/post-136406.html"><span class="post-title">دانلود فصل اول سریال وایکینگ ها Vikings 2013</span><span class="post-id">#136406</span></a></li>
+<li><a href="./posts/post-98965.html"><span class="post-title">دانلود فیلم گفت و گوی جذاب با مهران مدیری</span><span class="post-id">#98965</span></a></li>
+<li><a href="./posts/post-93227.html"><span class="post-title">دانلود فیلم سکوت کوهستان با کیفیت 1080p</span><span class="post-id">#93227</span></a></li>
+<li><a href="./posts/post-66269.html"><span class="post-title">دانلود انیمیشن شکارچیان اژدها Dragon Hunters 2008</span><span class="post-id">#66269</span></a></li>
+<li><a href="./posts/post-52867.html"><span class="post-title">دانلود انیمیشن باربی Barbie Mariposa and the Fairy Princess 2013</span><span class="post-id">#52867</span></a></li>
+<li><a href="./posts/post-34164.html"><span class="post-title">دانلود فیلم دعوت The Invite 2026</span><span class="post-id">#34164</span></a></li>
 
     </ul>
+    <div class="archive-bar">
+      <a class="btn btn-primary" href="./archive.html">Browse Full Archive (16 Posts)</a>
+    </div>
   </section>
-  <div class="footer">Updated: 2026-12-25 10:45 UTC &bull; <a href="https://site.doostihaa.workers.dev/">Doostihaa.com</a></div>
+  <div class="footer">Updated: 2026-12-25 11:39 UTC &bull; <a href="https://site.doostihaa.workers.dev/" target="_blank" rel="noopener">Doostihaa.com</a></div>
 </div>
 </body>
 </html>
